@@ -8,3 +8,4 @@ packages:
 # single feature.
 allowBuilds:
   esbuild: true
+trustLockfile: true
